@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-10T15:34:27Z" name="Test Suite for Buildout" finished-at="2025-10-10T15:35:34Z" duration-ms="66952">
+    <groups>
+    </groups>
+    <test started-at="2025-10-10T15:34:27Z" name="Test Cases for Buildout" finished-at="2025-10-10T15:35:34Z" duration-ms="66952">
+      <class name="demo.TestCases">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-10-10T21:04:27Z" name="startBrowser" finished-at="2025-10-10T21:04:31Z" duration-ms="3376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testCase01()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-10-10T21:04:31Z" name="testCase01" description="Verifying the About link on YouTube homepage" finished-at="2025-10-10T21:04:39Z" duration-ms="8590" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase01 -->
+        <test-method signature="testCase02()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-10-10T21:04:39Z" name="testCase02" description="Verifying the last movie in Top Selling section of Films tab" finished-at="2025-10-10T21:04:51Z" duration-ms="12047" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase02 -->
+        <test-method signature="testCase03()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-10-10T21:04:51Z" name="testCase03" description="Verifying the number of songs in the rightmost playlist in Music tab" finished-at="2025-10-10T21:05:03Z" duration-ms="11627" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase03 -->
+        <test-method signature="testCase04()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-10-10T21:05:03Z" name="testCase04" description="Printing the titles of 1st three news post and sum of likes" finished-at="2025-10-10T21:05:34Z" duration-ms="30784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase04 -->
+        <test-method is-config="true" signature="endTest()[pri:0, instance:demo.TestCases@abf688e]" started-at="2025-10-10T21:05:34Z" name="endTest" finished-at="2025-10-10T21:05:34Z" duration-ms="526" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTest -->
+      </class> <!-- demo.TestCases -->
+    </test> <!-- Test Cases for Buildout -->
+  </suite> <!-- Test Suite for Buildout -->
+</testng-results>
